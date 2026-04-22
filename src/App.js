@@ -1,7 +1,7 @@
-import Navbar from "./components/navbar"
-import Searchbox from "./components/searchbox";
-import Product from "./components/product";
-import Footer from "./components/footer";
+import Navbar from "./components/Navbar"
+import Searchbox from "./components/Searchbox";
+import Product from "./components/Product";
+import Footer from "./components/Footer";
 
 
 function App(){
